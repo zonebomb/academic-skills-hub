@@ -1,0 +1,350 @@
+{
+  "academic-humanizer": {
+    "zh_name": "学术文本润色",
+    "zh_description": "优化 AI 辅助学术论文与基金申请书的表达与学术语气"
+  },
+  "academic-letter-architect": {
+    "zh_name": "学术推荐信架构师",
+    "zh_description": "为撰写学生、博士后或同事的推荐信、证明材料及奖项提名提供结构与论证支持。"
+  },
+  "academic-paper": {
+    "zh_name": "学术论文全流程",
+    "zh_description": "12 智能体学术写作流水线：规划、大纲、修改、审稿回复与引用核查"
+  },
+  "academic-paper-reviewer": {
+    "zh_name": "学术论文审稿",
+    "zh_description": "多视角模拟同行评审与期刊匹配度评估"
+  },
+  "academic-paper-writer": {
+    "zh_name": "学术论文写作",
+    "zh_description": "撰写与打磨学术论文各章节与文献综述"
+  },
+  "academic-pipeline": {
+    "zh_name": "学术研究到论文流水线",
+    "zh_description": "从选题研究、写作、查重核验到多轮审稿的完整学术工作流"
+  },
+  "academic-pptx-skill": {
+    "zh_name": "学术 PPT 结构设计",
+    "zh_description": "专注会议报告、答辩与基金汇报的内容结构、结论式标题与图表规范"
+  },
+  "aeon": {
+    "zh_name": "aeon 时间序列机器学习",
+    "zh_description": "用于时间序列机器学习任务，涵盖分类、回归、聚类、预测、异常检测、分段与相似度搜索。"
+  },
+  "ai-check": {
+    "zh_name": "AI 率法证检测",
+    "zh_description": "基于静态规则多维度分析文本的 AI 生成特征并给出检测报告"
+  },
+  "ai-peer-review-skill": {
+    "zh_name": "多审稿人并行模拟评审",
+    "zh_description": "并行启动多名匿名审稿智能体进行独立评审，并汇总生成元评审（Meta-review）与问题矩阵"
+  },
+  "api-data-fetcher": {
+    "zh_name": "API 数据抓取",
+    "zh_description": "调用公开 API 获取并整理结构化研究数据"
+  },
+  "beamer-presentation": {
+    "zh_name": "Beamer 学术幻灯片",
+    "zh_description": "生成 LaTeX Beamer 学术汇报 PPT"
+  },
+  "career-document-architect": {
+    "zh_name": "学术求职文书架构师",
+    "zh_description": "撰写或审阅研究陈述、教学陈述、多元化陈述、简历及生物简介等学术求职材料时使用。"
+  },
+  "chart-type-chooser": {
+    "zh_name": "图表类型选择器",
+    "zh_description": "先分析数据文件、列出数据真正能支撑的候选结论，让用户选定结论并决定地图/分面/汇总等高成本选项后，再开始绘图。"
+  },
+  "citation-management": {
+    "zh_name": "文献引用管理",
+    "zh_description": "搜索 Google Scholar 与 PubMed 查找论文、提取元数据、校验引用信息并生成规范 BibTeX 条目。"
+  },
+  "dask": {
+    "zh_name": "Dask 分布式计算",
+    "zh_description": "用 Dask 把现有 pandas/NumPy 代码扩展到超出内存或跨集群运行，适合并行处理文件、分布式机器学习等场景。"
+  },
+  "datacommons-client": {
+    "zh_name": "Data Commons 客户端",
+    "zh_description": "通过 Data Commons 平台以编程方式查询全球公开统计数据，涵盖人口、经济、健康与环境等公共数据集。"
+  },
+  "deep-research": {
+    "zh_name": "深度研究",
+    "zh_description": "多智能体文献检索、系统性综述、Meta 分析与事实核查"
+  },
+  "doc": {
+    "zh_name": "Word 文档",
+    "zh_description": "读取、创建或编辑 .docx 文档时使用，尤其适用于需要保持排版格式的场景，建议配合 python-docx 与内置 scripts/render_docx.py 进行可视化检查。"
+  },
+  "econ-humanizer": {
+    "zh_name": "经济写作去 AI 化",
+    "zh_description": "去除经济学、金融与会计学术写作中的 AI 痕迹，按 John Cochrane 风格改写为平实、简短、主动语态、论断具体的清晰文风。"
+  },
+  "econ-humanizer-plus": {
+    "zh_name": "经管写作去AI味增强版",
+    "zh_description": "在 econ-humanizer 基础上补充更详尽的经管类论文专用规则，用于清除 AI 生成痕迹。"
+  },
+  "econ-referee": {
+    "zh_name": "econ-referee",
+    "zh_description": ""
+  },
+  "econ-slides": {
+    "zh_name": "经济论文幻灯片",
+    "zh_description": "把经济学、金融或会计论文转成专业的 Beamer 讲稿，含真实数据、讨论人版幻灯片和限时演讲稿，适合论文转报告场景。"
+  },
+  "econ-visualization": {
+    "zh_name": "经济图表可视化",
+    "zh_description": "为经济学论文生成出版级质量的图表。"
+  },
+  "econ-write": {
+    "zh_name": "经济写作",
+    "zh_description": "撰写经济学相关的文章、报告与分析内容。"
+  },
+  "econ-writing-plus": {
+    "zh_name": "econ-writing-plus",
+    "zh_description": ""
+  },
+  "excel-workbook": {
+    "zh_name": "Excel 工作簿",
+    "zh_description": "使用 openpyxl 创建、编辑、分析和美化 Excel 工作簿（.xlsx/.xlsm/.csv），支持公式、数字格式、条件格式、数据验证、表格、图表、合并表头、冻结窗格与打印设置，适用于电子表格、财务模型、仪表盘、追踪表或报告。"
+  },
+  "exploratory-data-analysis": {
+    "zh_name": "探索性数据分析",
+    "zh_description": "对 200 多种格式的科学数据文件进行全面的探索性分析，自动识别文件类型并生成包含结构、内容、质量与特征的详细 Markdown 报告。"
+  },
+  "financial-text-nlp": {
+    "zh_name": "金融文本情感分析",
+    "zh_description": "用 FinBERT、FinVADER 及金融领域模型分析财报 MD&A、业绩电话会和央行声明等财经文本的情感与立场，适用于会计金融类 NLP 任务而非通用聊天情感判断。"
+  },
+  "geopandas": {
+    "zh_name": "GeoPandas 地理数据处理",
+    "zh_description": "用 Python 读写与处理 shapefile、GeoJSON、GeoPackage 等地理矢量数据，支持空间分析、几何运算、坐标转换、空间连接、叠加分析与分级统计图绘制。"
+  },
+  "humanize-forensic": {
+    "zh_name": "句式突发性降 AI 率",
+    "zh_description": "配合 ai-check 优化句长变化（burstiness）与表达自然度以降低 AI 特征"
+  },
+  "humanize-ml-paper": {
+    "zh_name": "ML/AI 论文去 AI 风格",
+    "zh_description": "专为机器学习与顶会（ICLR/NeurIPS/ICML）论文设计的自然学术化改写技能"
+  },
+  "humanizer-blader": {
+    "zh_name": "去 AI 味改写 (blader)",
+    "zh_description": "消除 AI 写作痕迹（对比句、模板开头、破折号滥用、夸张措辞等）而不改变原意"
+  },
+  "humanizer-score-55": {
+    "zh_name": "55 项 AI 特征检测与 0-100 评分",
+    "zh_description": "检测 55 种 AI 写作模式、输出 0-100 AI 味评分并按 5 种语气风格改写"
+  },
+  "hypothesis-generation": {
+    "zh_name": "假设生成",
+    "zh_description": "依据科学方法框架，从观察或实验数据中提炼可检验的假设、预测与机制，并设计验证实验。"
+  },
+  "latex-econ-model": {
+    "zh_name": "latex-econ-model",
+    "zh_description": ""
+  },
+  "latex-posters": {
+    "zh_name": "latex-posters",
+    "zh_description": ""
+  },
+  "latex-tables": {
+    "zh_name": "latex-tables",
+    "zh_description": ""
+  },
+  "lit-review-assistant": {
+    "zh_name": "lit-review-assistant",
+    "zh_description": ""
+  },
+  "literature-review": {
+    "zh_name": "literature-review",
+    "zh_description": ""
+  },
+  "literature-review-tools": {
+    "zh_name": "文献综述工具集",
+    "zh_description": "辅助文献检索、去重、筛选与综述整理的配套工具"
+  },
+  "market-research-reports": {
+    "zh_name": "market-research-reports",
+    "zh_description": ""
+  },
+  "markitdown": {
+    "zh_name": "markitdown",
+    "zh_description": ""
+  },
+  "matplotlib": {
+    "zh_name": "matplotlib",
+    "zh_description": ""
+  },
+  "nature-figure-production": {
+    "zh_name": "nature-figure-production",
+    "zh_description": ""
+  },
+  "networkx": {
+    "zh_name": "networkx",
+    "zh_description": ""
+  },
+  "notion-research-documentation": {
+    "zh_name": "notion-research-documentation",
+    "zh_description": ""
+  },
+  "openalex-api": {
+    "zh_name": "openalex-api",
+    "zh_description": ""
+  },
+  "paper-2-acfin-web": {
+    "zh_name": "paper-2-acfin-web",
+    "zh_description": ""
+  },
+  "paper-2-web": {
+    "zh_name": "paper-2-web",
+    "zh_description": ""
+  },
+  "paper-pdf": {
+    "zh_name": "paper-pdf",
+    "zh_description": ""
+  },
+  "paper-review-evidence": {
+    "zh_name": "证据锚定审稿意见",
+    "zh_description": "核验论文贡献宣称、实验基线公平性与参考文献证据链，生成公正审稿报告"
+  },
+  "paper-search-mcp": {
+    "zh_name": "多源学术论文检索 (20+库)",
+    "zh_description": "覆盖 arXiv、PubMed、Semantic Scholar、CrossRef 等 20+ 数据库的论文搜索与阅读"
+  },
+  "paper-search-pro": {
+    "zh_name": "中英文论文检索 Pro",
+    "zh_description": "支持 OpenAlex/arXiv/OpenReview 及中文 NSSD/知网布尔检索式、JCR/中科院分区筛选与 BibTeX 导出"
+  },
+  "peer-review": {
+    "zh_name": "peer-review",
+    "zh_description": ""
+  },
+  "plotly": {
+    "zh_name": "plotly",
+    "zh_description": ""
+  },
+  "polars": {
+    "zh_name": "polars",
+    "zh_description": ""
+  },
+  "ppt-master": {
+    "zh_name": "PPT 演示文稿大师",
+    "zh_description": "生成、重构、美化与填充可编辑 PPTX 幻灯片"
+  },
+  "pyfixest": {
+    "zh_name": "pyfixest",
+    "zh_description": ""
+  },
+  "pymc-bayesian-modeling": {
+    "zh_name": "pymc-bayesian-modeling",
+    "zh_description": ""
+  },
+  "python-panel-data": {
+    "zh_name": "python-panel-data",
+    "zh_description": ""
+  },
+  "r-econometrics": {
+    "zh_name": "R 计量经济学",
+    "zh_description": "使用 R 进行计量回归、面板数据与因果推断分析"
+  },
+  "research-ideation": {
+    "zh_name": "研究选题构思",
+    "zh_description": "辅助形成研究问题、假说与研究设计"
+  },
+  "research-lookup": {
+    "zh_name": "学术文献检索",
+    "zh_description": "检索论文、期刊与引用信息"
+  },
+  "scholar-evaluation": {
+    "zh_name": "学术质量评估",
+    "zh_description": "评估研究方法严谨性与论文质量"
+  },
+  "scientific-brainstorming": {
+    "zh_name": "scientific-brainstorming",
+    "zh_description": ""
+  },
+  "scientific-critical-thinking": {
+    "zh_name": "科学批判性思维",
+    "zh_description": "审视论证逻辑、因果推断与实验设计漏洞"
+  },
+  "scientific-schematics": {
+    "zh_name": "scientific-schematics",
+    "zh_description": ""
+  },
+  "scientific-slides": {
+    "zh_name": "scientific-slides",
+    "zh_description": ""
+  },
+  "scientific-writing": {
+    "zh_name": "scientific-writing",
+    "zh_description": ""
+  },
+  "scikit-learn": {
+    "zh_name": "机器学习建模",
+    "zh_description": "使用 scikit-learn 进行分类、回归与交叉验证"
+  },
+  "seaborn": {
+    "zh_name": "Seaborn 数据可视化",
+    "zh_description": "使用 Python seaborn 绘制统计图表"
+  },
+  "sec-edgar": {
+    "zh_name": "SEC 财报抓取",
+    "zh_description": "查询与解析美股上市公司 SEC EDGAR 财报数据"
+  },
+  "shap": {
+    "zh_name": "shap",
+    "zh_description": ""
+  },
+  "simpy": {
+    "zh_name": "simpy",
+    "zh_description": ""
+  },
+  "slides": {
+    "zh_name": "slides",
+    "zh_description": ""
+  },
+  "sr-screener": {
+    "zh_name": "系统综述文献筛选",
+    "zh_description": "依据纳入排除标准进行题目/摘要与全文双盲筛选"
+  },
+  "stata-data-cleaning": {
+    "zh_name": "Stata 数据清洗",
+    "zh_description": "使用 Stata 进行数据整理、合并与缺失值处理"
+  },
+  "stata-regression": {
+    "zh_name": "Stata 回归分析",
+    "zh_description": "使用 Stata 运行 OLS、固定效应、DID 与工具变量回归"
+  },
+  "statistical-analysis": {
+    "zh_name": "统计分析",
+    "zh_description": "常用假设检验、方差分析与统计建模"
+  },
+  "statsmodels": {
+    "zh_name": "Python 统计建模",
+    "zh_description": "使用 statsmodels 进行回归与时间序列分析"
+  },
+  "sympy": {
+    "zh_name": "sympy",
+    "zh_description": ""
+  },
+  "umap-learn": {
+    "zh_name": "umap-learn",
+    "zh_description": ""
+  },
+  "vaex": {
+    "zh_name": "vaex",
+    "zh_description": ""
+  },
+  "venue-templates": {
+    "zh_name": "期刊会议模板",
+    "zh_description": "适配主流学术期刊与会议排版模板"
+  },
+  "web-scrape": {
+    "zh_name": "网页数据抓取",
+    "zh_description": "抓取并解析网页结构化信息"
+  },
+  "wrds": {
+    "zh_name": "WRDS 金融数据库",
+    "zh_description": "查询 Wharton Research Data Services 金融与会计数据"
+  }
+}
