@@ -84,8 +84,8 @@
     "zh_description": "在 econ-humanizer 基础上补充更详尽的经管类论文专用规则，用于清除 AI 生成痕迹。"
   },
   "econ-referee": {
-    "zh_name": "econ-referee",
-    "zh_description": ""
+    "zh_name": "经管论文模拟审稿",
+    "zh_description": "模拟经济学/金融/会计期刊审稿人，检查数据忠实度、数值与因果论证"
   },
   "econ-slides": {
     "zh_name": "经济论文幻灯片",
@@ -100,8 +100,8 @@
     "zh_description": "撰写经济学相关的文章、报告与分析内容。"
   },
   "econ-writing-plus": {
-    "zh_name": "econ-writing-plus",
-    "zh_description": ""
+    "zh_name": "经管论文写作增强版",
+    "zh_description": "强化经管论文写作、基金申请与审稿回复的进阶表达规范"
   },
   "excel-workbook": {
     "zh_name": "Excel 工作簿",
@@ -140,68 +140,68 @@
     "zh_description": "依据科学方法框架，从观察或实验数据中提炼可检验的假设、预测与机制，并设计验证实验。"
   },
   "latex-econ-model": {
-    "zh_name": "latex-econ-model",
-    "zh_description": ""
+    "zh_name": "LaTeX 经济模型排版",
+    "zh_description": "使用规范符号在 LaTeX 中编写与排版经济学理论模型"
   },
   "latex-posters": {
-    "zh_name": "latex-posters",
-    "zh_description": ""
+    "zh_name": "LaTeX 学术海报制作",
+    "zh_description": "使用 beamerposter/tikzposter 等制作学术会议展示海报"
   },
   "latex-tables": {
-    "zh_name": "latex-tables",
-    "zh_description": ""
+    "zh_name": "LaTeX 回归表格生成",
+    "zh_description": "生成符合顶刊发表规范的 LaTeX 实证回归结果表"
   },
   "lit-review-assistant": {
-    "zh_name": "lit-review-assistant",
-    "zh_description": ""
+    "zh_name": "经管文献综述助手",
+    "zh_description": "检索、总结与综合整理经济学与金融学学术文献"
   },
   "literature-review": {
-    "zh_name": "literature-review",
-    "zh_description": ""
+    "zh_name": "多库系统文献综述",
+    "zh_description": "联合 PubMed、arXiv、Semantic Scholar 等开展系统性文献综述"
   },
   "literature-review-tools": {
     "zh_name": "文献综述工具集",
     "zh_description": "辅助文献检索、去重、筛选与综述整理的配套工具"
   },
   "market-research-reports": {
-    "zh_name": "market-research-reports",
-    "zh_description": ""
+    "zh_name": "深度行业研究报告",
+    "zh_description": "生成咨询公司风格（麦肯锡/BCG/Gartner）的深度行业研报"
   },
   "markitdown": {
-    "zh_name": "markitdown",
-    "zh_description": ""
+    "zh_name": "万物转 Markdown",
+    "zh_description": "将 PDF、DOCX、PPTX、XLSX、图片 OCR 等转换为 Markdown"
   },
   "matplotlib": {
-    "zh_name": "matplotlib",
-    "zh_description": ""
+    "zh_name": "Matplotlib 精细绘图",
+    "zh_description": "使用 Python matplotlib 对图表每个元素进行底层精细定制"
   },
   "nature-figure-production": {
-    "zh_name": "nature-figure-production",
-    "zh_description": ""
+    "zh_name": "Nature 级科研配图制作",
+    "zh_description": "按 Nature 等顶刊标准制作、美化与检查投稿级科研插图"
   },
   "networkx": {
-    "zh_name": "networkx",
-    "zh_description": ""
+    "zh_name": "NetworkX 复杂网络分析",
+    "zh_description": "使用 Python 构建、分析与可视化复杂网络与图结构数据"
   },
   "notion-research-documentation": {
-    "zh_name": "notion-research-documentation",
-    "zh_description": ""
+    "zh_name": "Notion 研究文档整理",
+    "zh_description": "检索 Notion 工作区内容并汇总为结构化研究文档"
   },
   "openalex-api": {
-    "zh_name": "openalex-api",
-    "zh_description": ""
+    "zh_name": "OpenAlex 学术元数据分析",
+    "zh_description": "通过 OpenAlex REST API 检索与分析论文、作者、机构与引文"
   },
   "paper-2-acfin-web": {
-    "zh_name": "paper-2-acfin-web",
-    "zh_description": ""
+    "zh_name": "会计金融论文网页传播",
+    "zh_description": "将会计/金融论文转化为交互式项目主页、研讨会视频与海报"
   },
   "paper-2-web": {
-    "zh_name": "paper-2-web",
-    "zh_description": ""
+    "zh_name": "论文转交互式网页展示",
+    "zh_description": "将学术论文转化为项目主页、演示文稿等传播形式"
   },
   "paper-pdf": {
-    "zh_name": "paper-pdf",
-    "zh_description": ""
+    "zh_name": "学术论文 PDF 精准解析",
+    "zh_description": "提取学术论文 PDF 的文本、页面图像、表格、图表与交叉引用"
   },
   "paper-review-evidence": {
     "zh_name": "证据锚定审稿意见",
@@ -216,32 +216,32 @@
     "zh_description": "支持 OpenAlex/arXiv/OpenReview 及中文 NSSD/知网布尔检索式、JCR/中科院分区筛选与 BibTeX 导出"
   },
   "peer-review": {
-    "zh_name": "peer-review",
-    "zh_description": ""
+    "zh_name": "结构化同行评审",
+    "zh_description": "基于检查清单撰写法定的学术稿件或基金项目同行评审意见"
   },
   "plotly": {
-    "zh_name": "plotly",
-    "zh_description": ""
+    "zh_name": "Plotly 交互式图表",
+    "zh_description": "创建支持悬停、缩放与网页嵌入的交互式数据可视化图表"
   },
   "polars": {
-    "zh_name": "polars",
-    "zh_description": ""
+    "zh_name": "Polars 高性能数据框",
+    "zh_description": "比 pandas 更快的高性能内存 DataFrame 数据处理库"
   },
   "ppt-master": {
     "zh_name": "PPT 演示文稿大师",
     "zh_description": "生成、重构、美化与填充可编辑 PPTX 幻灯片"
   },
   "pyfixest": {
-    "zh_name": "pyfixest",
-    "zh_description": ""
+    "zh_name": "PyFixest 高维固定效应回归",
+    "zh_description": "Python 版 reghdfe/fixest：支持高维固定效应 OLS/IV/DID 与制表"
   },
   "pymc-bayesian-modeling": {
-    "zh_name": "pymc-bayesian-modeling",
-    "zh_description": ""
+    "zh_name": "PyMC 贝叶斯建模",
+    "zh_description": "构建分层贝叶斯模型、MCMC (NUTS) 采样与模型比较"
   },
   "python-panel-data": {
-    "zh_name": "python-panel-data",
-    "zh_description": ""
+    "zh_name": "Python 面板数据分析",
+    "zh_description": "使用 linearmodels 与 pandas 进行面板数据计量回归分析"
   },
   "r-econometrics": {
     "zh_name": "R 计量经济学",
@@ -260,24 +260,24 @@
     "zh_description": "评估研究方法严谨性与论文质量"
   },
   "scientific-brainstorming": {
-    "zh_name": "scientific-brainstorming",
-    "zh_description": ""
+    "zh_name": "科研头脑风暴",
+    "zh_description": "开放式科研创意发散与跨学科研究方向探索"
   },
   "scientific-critical-thinking": {
     "zh_name": "科学批判性思维",
     "zh_description": "审视论证逻辑、因果推断与实验设计漏洞"
   },
   "scientific-schematics": {
-    "zh_name": "scientific-schematics",
-    "zh_description": ""
+    "zh_name": "AI 科研原理图绘制",
+    "zh_description": "使用 AI 迭代生成并精修期刊发表级的科研示意图"
   },
   "scientific-slides": {
-    "zh_name": "scientific-slides",
-    "zh_description": ""
+    "zh_name": "科研学术汇报 PPT",
+    "zh_description": "制作学术报告与会议演讲用的 PowerPoint 幻灯片"
   },
   "scientific-writing": {
-    "zh_name": "scientific-writing",
-    "zh_description": ""
+    "zh_name": "科学论文段落写作",
+    "zh_description": "撰写连贯完整的学术论文段落与手稿正文"
   },
   "scikit-learn": {
     "zh_name": "机器学习建模",
@@ -292,16 +292,16 @@
     "zh_description": "查询与解析美股上市公司 SEC EDGAR 财报数据"
   },
   "shap": {
-    "zh_name": "shap",
-    "zh_description": ""
+    "zh_name": "SHAP 模型可解释性分析",
+    "zh_description": "使用 SHAP 值解释机器学习模型的特征贡献与预测机制"
   },
   "simpy": {
-    "zh_name": "simpy",
-    "zh_description": ""
+    "zh_name": "SimPy 离散事件仿真",
+    "zh_description": "使用 Python 构建系统与排队流程的离散事件仿真模型"
   },
   "slides": {
-    "zh_name": "slides",
-    "zh_description": ""
+    "zh_name": "PowerPoint (.pptx) 制作",
+    "zh_description": "使用 python-pptx 创建、编辑与校验 16:9 专业幻灯片"
   },
   "sr-screener": {
     "zh_name": "系统综述文献筛选",
@@ -324,16 +324,16 @@
     "zh_description": "使用 statsmodels 进行回归与时间序列分析"
   },
   "sympy": {
-    "zh_name": "sympy",
-    "zh_description": ""
+    "zh_name": "SymPy 符号数学计算",
+    "zh_description": "使用 Python 进行符号微积分、方程求解与公式推导"
   },
   "umap-learn": {
-    "zh_name": "umap-learn",
-    "zh_description": ""
+    "zh_name": "UMAP 非线性降维",
+    "zh_description": "用于高维数据的 2D/3D 可视化降维与聚类预处理"
   },
   "vaex": {
-    "zh_name": "vaex",
-    "zh_description": ""
+    "zh_name": "Vaex 十亿级表格分析",
+    "zh_description": "处理远超内存容量的十亿行级超大表格数据集"
   },
   "venue-templates": {
     "zh_name": "期刊会议模板",
